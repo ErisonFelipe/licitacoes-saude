@@ -1,0 +1,4 @@
+categoria,data_encerramento,data_publicacao,fonte,id,link,modalidade,orgao,resumo,titulo,valor
+medicamentos,2024-01-30,2024-01-15,Portal de Compras Gov,001,https://exemplo.com/edital/001,Pregão Eletrônico,SECRETARIA MUNICIPAL DE SAÚDE,,PREGÃO ELETRÔNICO 001/2024 - AQUISIÇÃO DE MEDICAMENTOS,"R$ 150.000,00"
+equipamentos,2024-01-25,2024-01-14,Portal de Compras Gov,002,https://exemplo.com/edital/002,Dispensa,HOSPITAL REGIONAL,,DISPENSA DE LICITAÇÃO - EQUIPAMENTOS HOSPITALARES,"R$ 85.000,00"
+,2024-01-28,2024-01-13,Diário Oficial da União,,https://exemplo.com/dou/001,,MINISTÉRIO DA SAÚDE,Contratação de serviços de enfermagem para unidades básicas,EDITAL DE CHAMAMENTO PÚBLICO - SERVIÇOS DE ENFERMAGEM,"R$ 200.000,00"

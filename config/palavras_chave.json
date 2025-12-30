@@ -1,0 +1,27 @@
+{
+  "saude": [
+    "saúde", "hospital", "médic", "enferm", "medicamento",
+    "equipamento médico", "UTI", "prótese", "ortése", "vacina",
+    "seringa", "luva", "máscara", "ambulância", "laboratório",
+    "diagnóstico", "tratamento", "terapia", "fisioterapia",
+    "pronto-socorro", "emergência", "clínica", "consultório",
+    "farmácia", "drogaria", "insumo", "material hospitalar",
+    "hemodiálise", "quimioterapia", "radioterapia", "cirurgia"
+  ],
+  "exclusao": [
+    "educação", "obras", "construção", "transporte",
+    "agricultura", "meio ambiente", "esporte", "cultura",
+    "turismo", "energia", "saneamento", "habitação",
+    "segurança pública", "defesa", "administração"
+  ],
+  "urgencia": [
+    "urgente", "emergência", "imediat", "prioritário",
+    "crítico", "necessidade imediata", "urgência"
+  ],
+  "categorias": {
+    "medicamentos": ["medicamento", "fármaco", "droga", "remédio"],
+    "equipamentos": ["equipamento", "aparelho", "instrumento"],
+    "materiais": ["material", "consumível", "descarta"],
+    "servicos": ["serviço", "manutenção", "instalação"]
+  }
+} 

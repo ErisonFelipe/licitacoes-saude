@@ -1,0 +1,33 @@
+# Fontes de dados
+fontes_editais:
+  - nome: "Portal de Compras Gov"
+    url: "https://www.portaldecompras.gov.br"
+    tipo: "scraping"
+    ativo: true
+  
+  - nome: "Diário Oficial da União"
+    url: "https://www.in.gov.br"
+    tipo: "api"
+    ativo: true
+  
+  - nome: "Editais Estaduais"
+    url_base: "https://www.{estado}.gov.br/licitacoes"
+    tipo: "scraping"
+    ativo: true
+
+# Palavras-chave para saúde
+palavras_chave:
+  saude: ["saúde", "hospital", "médic", "enferm", "medicamento", "equipamento médico", "UTI", "prótese", "ortése", "vacina", "seringa", "luva", "máscara"]
+  exclusao: ["educação", "obras", "construção", "transporte", "agricultura"]
+
+# Configuração Google Sheets
+google_sheets:
+  planilha_id: "SEU_ID_AQUI"
+  aba_principal: "Editais"
+  intervalo_dados: "A1:Z1000"
+
+# Processamento
+processamento:
+  intervalo_execucao: 3600  # segundos
+  manter_pdfs: 30  # dias
+  limiar_relevancia: 0.7

@@ -1,0 +1,61 @@
+﻿# Configurações de APIs e fontes de dados
+apis:
+  portal_compras:
+    url: "https://api.portaldecompras.gov.br/api/v1/notices/search"
+    ativo: true
+    timeout: 30
+    max_results: 20
+  
+  diario_oficial:
+    url: "https://www.in.gov.br/consulta/-/buscar/dou"
+    ativo: true
+    timeout: 30
+    max_results: 15
+  
+  estadao_concursos:
+    url: "https://concursos.estadao.com.br/api/editais"
+    ativo: false
+    timeout: 25
+
+# Palavras-chave para busca
+busca:
+  termos_saude: [
+    "saúde", "hospital", "médic", "enferm", "medicamento",
+    "equipamento médico", "UTI", "prótese", "ortése", "vacina",
+    "seringa", "luva", "máscara", "ambulância", "laboratório",
+    "diagnóstico", "tratamento", "terapia", "fisioterapia"
+  ]
+  
+  termos_exclusao: [
+    "educação", "obras", "construção", "transporte",
+    "agricultura", "meio ambiente", "esporte", "cultura"
+  ]
+
+# Configurações de requisição
+request:
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  retry_attempts: 3
+  retry_delay: 2
+  cache_time: 300  # 5 minutos em segundos
+
+# Categorias para classificação
+categorias:
+  medicamentos:
+    termos: ["medicamento", "fármaco", "droga", "remédio", "comprimido"]
+    prioridade: 1
+  
+  equipamentos:
+    termos: ["equipamento", "aparelho", "instrumento", "máquina"]
+    prioridade: 2
+  
+  materiais:
+    termos: ["material", "consumível", "gaze", "algodão", "soro"]
+    prioridade: 3
+  
+  servicos:
+    termos: ["serviço", "manutenção", "enfermagem", "limpeza"]
+    prioridade: 4
+  
+  outros:
+    termos: []
+    prioridade: 5
